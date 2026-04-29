@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Premium Auth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex align-items-center justify-content-center py-5">
+    <!-- Background Decoration -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="glass-card p-5 w-100" style="max-width: 450px;">
+        <div class="text-center mb-5">
+            <div class="bg-primary bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-4 shadow-lg pulse-premium" style="width: 70px; height: 70px; background: var(--primary-gradient) !important;">
+                <i class="fa-solid fa-shield-halved fs-2"></i>
+            </div>
+            <h2 class="fw-bold">DINESH KUMAR AS</h2>
+            <p class="text-muted">Enter your credentials to access your account</p>
+        </div>
+
+        <div id="alertMessage" class="alert d-none text-center" role="alert"></div>
+
+        <form id="loginForm">
+            <div class="form-floating mb-4 premium-input-group">
+                <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                <label for="email"><i class="fa-solid fa-envelope me-2 text-primary"></i>Email address</label>
+            </div>
+            <div class="form-floating mb-4 premium-input-group position-relative">
+                <input type="password" class="form-control" id="password" placeholder="Password" required>
+                <label for="password"><i class="fa-solid fa-key me-2 text-primary"></i>Password</label>
+                <button type="button" id="togglePassword" class="btn position-absolute end-0 top-50 translate-middle-y me-2 text-muted border-0 bg-transparent" style="z-index: 10;">
+                    <i class="fa-solid fa-eye" id="eyeIcon"></i>
+                </button>
+            </div>
+
+            <button type="submit" id="loginBtn" class="btn btn-premium w-100 py-3 mt-2">
+                Log In <i class="fa-solid fa-arrow-right-to-bracket ms-2"></i>
+            </button>
+
+            <div class="text-center mt-4">
+                <p class="text-muted mb-0">Don't have an account? <a href="register.html" class="text-primary fw-bold text-decoration-none">Sign up</a></p>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

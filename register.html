@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - Premium Auth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex align-items-center justify-content-center py-5">
+    <!-- Background Decoration -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="glass-card p-5 w-100" style="max-width: 480px;">
+        <div class="text-center mb-5">
+            <div class="bg-primary bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                <i class="fa-solid fa-user-plus fs-3"></i>
+            </div>
+            <h2 class="fw-bold">DINESH KUMAR AS</h2>
+            <p class="text-muted">Join us today and secure your data</p>
+        </div>
+
+        <div id="alertMessage" class="alert d-none text-center" role="alert"></div>
+
+        <form id="registerForm">
+            <div class="form-floating mb-4 premium-input-group">
+                <input type="text" class="form-control" id="name" placeholder="Full Name" required>
+                <label for="name"><i class="fa-solid fa-user me-2 text-primary"></i>Full Name</label>
+            </div>
+            <div class="form-floating mb-4 premium-input-group">
+                <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                <label for="email"><i class="fa-solid fa-envelope me-2 text-primary"></i>Email address</label>
+            </div>
+            <div class="form-floating mb-2 premium-input-group">
+                <input type="password" class="form-control" id="password" placeholder="Password" required>
+                <label for="password"><i class="fa-solid fa-key me-2 text-primary"></i>Password</label>
+            </div>
+            
+            <!-- Real-time Password Requirements UX -->
+            <div id="passwordRequirements" class="mb-4 px-3 d-none">
+                <div class="requirement-item small text-muted mb-1" id="req-length">
+                    <i class="fa-solid fa-circle-xmark me-2 text-danger"></i>At least 8 characters
+                </div>
+                <div class="requirement-item small text-muted mb-1" id="req-number">
+                    <i class="fa-solid fa-circle-xmark me-2 text-danger"></i>At least 1 number
+                </div>
+                <div class="requirement-item small text-muted mb-1" id="req-special">
+                    <i class="fa-solid fa-circle-xmark me-2 text-danger"></i>At least 1 special character
+                </div>
+            </div>
+
+            <button type="submit" id="registerBtn" class="btn btn-premium w-100 py-3 mt-2">
+                Get Started <i class="fa-solid fa-chevron-right ms-2"></i>
+            </button>
+
+            <div class="text-center mt-4">
+                <p class="text-muted mb-0">Already have an account? <a href="login.html" class="text-primary fw-bold text-decoration-none">Log in</a></p>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuthSystem - Secure Your Future</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <!-- Background Decoration -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar navbar-expand-lg navbar-light navbar-premium py-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 text-primary" href="#">
+                <i class="fa-solid fa-shield-halved me-2"></i>DINESH KUMAR AS
+            </a>
+            <div class="ms-auto">
+                <a href="login.html" class="btn btn-outline-primary rounded-pill px-4 fw-bold me-2">Log In</a>
+                <a href="register.html" class="btn btn-premium rounded-pill px-4">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container flex-grow-1 d-flex align-items-center py-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <div class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-4 fw-bold shadow-sm">
+                    <i class="fa-solid fa-code me-2"></i>Full-Stack Internship Challenge
+                </div>
+                <h1 class="display-2 fw-800 text-dark mb-4" style="line-height: 1.05; letter-spacing: -2px;">
+                    The <span class="text-primary">Secured</span> Identity Platform.
+                </h1>
+                <p class="lead text-muted mb-5 fs-4" style="max-width: 600px;">
+                    A high-fidelity authentication system featuring secure Redis sessions, MongoDB profiles, and MySQL data management.
+                </p>
+                <div class="d-flex gap-3">
+                    <a href="register.html" class="btn btn-premium btn-lg rounded-pill px-5 py-3 shadow-lg">Get Started Today</a>
+                    <a href="#work" class="btn btn-light btn-lg rounded-pill px-5 py-3 border shadow-sm">View Projects</a>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="position-relative">
+                    <div class="glass-card p-4 mx-auto shadow-2xl" style="transform: perspective(1000px) rotateY(-10deg) rotateX(10deg); border-radius: 3rem;">
+                        <img src="https://img.freepik.com/free-vector/security-concept-illustration_114360-1013.jpg" alt="Security" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                    <!-- Subtle Floating Element -->
+                    <div class="position-absolute top-0 start-0 translate-middle-y bg-white p-3 rounded-4 shadow-lg d-none d-md-block" style="margin-left: -40px; margin-top: 50px;">
+                        <i class="fa-solid fa-lock text-primary fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- About Me Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="glass-card p-5 border-0 shadow-lg" style="background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(240,245,255,0.9) 100%);">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                        <div class="position-relative d-inline-block">
+                            <img src="assets/booth/avatar_view_1.png" alt="Dinesh Kumar AS" class="rounded-circle shadow-lg border border-4 border-white" style="width: 200px; height: 200px; object-fit: cover;">
+                            <div class="position-absolute bottom-0 end-0 bg-primary text-white p-2 rounded-circle shadow">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <h6 class="text-primary fw-bold text-uppercase tracking-wider mb-2">About the Developer</h6>
+                        <h2 class="display-6 fw-800 mb-4 text-dark">Dinesh Kumar AS</h2>
+                        <p class="lead text-muted fs-5" style="text-align: justify;">
+                            Motivated AIML undergraduate at CIT Chennai with strong expertise in Python, Java, machine learning, and computer vision. Experienced in building AI-driven solutions including medical diagnosis systems, predictive models, and applications like <strong>FIGGY</strong>. Possesses strong problem-solving and communication skills, with a passion for developing impactful real-world solutions and continuously advancing in AI and technology.
+                        </p>
+                        <div class="d-flex gap-4 mt-4">
+                            <a href="https://github.com/dineshkumarAS-creator" target="_blank" class="text-dark fs-4 hover-up transition-all"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/dinesh-kumar-as-3049a8277" target="_blank" class="text-primary fs-4 hover-up transition-all"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="mailto:dineshkumaras.aiml2024@citchennai.net" class="text-danger fs-4 hover-up transition-all"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Section -->
+    <section id="work" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="text-primary fw-bold text-uppercase tracking-widest mb-2">My Work & Expertise</h6>
+                <h2 class="display-4 fw-800 text-dark">The <span class="text-gradient">Bento</span> Portfolio</h2>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Large Featured Project -->
+                <div class="col-lg-8">
+                    <div class="bento-card bento-featured h-100 p-5 position-relative overflow-hidden">
+                        <div class="position-relative z-index-2">
+                            <div class="badge bg-primary px-3 py-2 rounded-pill mb-4">Featured Project</div>
+                            <h3 class="display-5 fw-800 mb-4 text-dark">FIGGY</h3>
+                            <p class="lead text-muted mb-5 fs-4">
+                                AI-Powered Parametric Income Insurance for Gig Workers. Built an AI-driven income protection system using machine learning models to automate insurance claims.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge border text-dark fw-normal rounded-pill px-4 py-2">Machine Learning</span>
+                                <span class="badge border text-dark fw-normal rounded-pill px-4 py-2">Blockchain</span>
+                                <span class="badge border text-dark fw-normal rounded-pill px-4 py-2">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Skills Card -->
+                <div class="col-lg-4">
+                    <div class="bento-card bento-accent h-100 p-5 border-0">
+                        <i class="fa-solid fa-brain fs-1 mb-4 text-white"></i>
+                        <h4 class="fw-bold mb-4 text-white">AI & ML Expertise</h4>
+                        <ul class="list-unstyled mb-0 text-white">
+                            <li class="mb-3 d-flex align-items-center"><i class="fa-solid fa-check-circle me-2 opacity-75"></i> TensorFlow & PyTorch</li>
+                            <li class="mb-3 d-flex align-items-center"><i class="fa-solid fa-check-circle me-2 opacity-75"></i> Computer Vision (CNNs)</li>
+                            <li class="mb-3 d-flex align-items-center"><i class="fa-solid fa-check-circle me-2 opacity-75"></i> Scikit-Learn & Pandas</li>
+                            <li class="mb-0 d-flex align-items-center"><i class="fa-solid fa-check-circle me-2 opacity-75"></i> Model Evaluation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Secondary Project Card -->
+                <div class="col-lg-5">
+                    <div class="bento-card h-100 p-5 bg-white">
+                        <div class="bg-success bg-opacity-10 text-success p-3 rounded-4 d-inline-block mb-4">
+                            <i class="fa-solid fa-eye fs-2"></i>
+                        </div>
+                        <h3 class="fw-bold mb-3 text-dark">Ocular AI</h3>
+                        <p class="text-muted mb-4 fs-5">
+                            AI-Based Ocular Disease Detection using CNNs and iris segmentation to classify ocular diseases with high accuracy.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Computer Vision</span>
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2">Medical AI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wide Tools & Technologies Card -->
+                <div class="col-lg-7">
+                    <div class="bento-card bento-dark h-100 p-5">
+                        <h4 class="fw-bold mb-4 d-flex align-items-center text-white">
+                            <i class="fa-solid fa-layer-group me-3 text-primary"></i> Tech Stack & Tools
+                        </h4>
+                        <div class="d-flex flex-wrap gap-3">
+                            <span class="px-4 py-3 bg-white bg-opacity-10 rounded-4 transition-all hover-up text-white">Java</span>
+                            <span class="px-4 py-3 bg-white bg-opacity-10 rounded-4 transition-all hover-up text-white">Flutter</span>
+                            <span class="px-4 py-3 bg-white bg-opacity-10 rounded-4 transition-all hover-up text-white">Next.js</span>
+                            <span class="px-4 py-3 bg-white bg-opacity-10 rounded-4 transition-all hover-up text-white">MongoDB</span>
+                            <span class="px-4 py-3 bg-white bg-opacity-10 rounded-4 transition-all hover-up text-white">Supabase</span>
+                            <span class="px-4 py-3 bg-white bg-opacity-10 rounded-4 transition-all hover-up text-white">Postman</span>
+                            <span class="px-4 py-3 bg-white bg-opacity-10 rounded-4 transition-all hover-up text-white">Git/GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 bg-white border-top mt-5">
+        <div class="container text-center">
+            <div class="d-flex justify-content-center gap-4 mb-3">
+                <a href="https://github.com/dineshkumarAS-creator" target="_blank" class="text-dark fs-5 hover-up transition-all"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/dinesh-kumar-as-3049a8277" target="_blank" class="text-primary fs-5 hover-up transition-all"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:dineshkumaras.aiml2024@citchennai.net" class="text-danger fs-5 hover-up transition-all"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p class="text-muted small mb-0">&copy; 2026 Dinesh Kumar AS. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
